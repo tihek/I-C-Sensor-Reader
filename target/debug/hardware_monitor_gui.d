@@ -1,0 +1,1 @@
+C:\Users\Admin\RustroverProjects\course\ work\target\debug\hardware_monitor_gui.exe: C:\Users\Admin\RustroverProjects\course\ work\src\error.rs C:\Users\Admin\RustroverProjects\course\ work\src\main.rs C:\Users\Admin\RustroverProjects\course\ work\src\sensor.rs

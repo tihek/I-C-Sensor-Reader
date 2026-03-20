@@ -1,0 +1,1 @@
+C:\Users\Admin\RustroverProjects\course\ work\target\debug\untitled3.exe: C:\Users\Admin\RustroverProjects\course\ work\src\display.rs C:\Users\Admin\RustroverProjects\course\ work\src\error.rs C:\Users\Admin\RustroverProjects\course\ work\src\main.rs C:\Users\Admin\RustroverProjects\course\ work\src\sensor.rs
